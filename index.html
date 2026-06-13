@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CCNA Question</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            background-color: #f5f5f5;
+        }
+
+        h1 {
+            text-align: center;
+            color: navy;
+        }
+
+        .question-box {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 100%;
+            max-width: 900px;
+            display: block;
+            margin: auto;
+            border: 2px solid black;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CCNA Practice Question</h1>
+
+    <div class="question-box">
+
+        <h2>Question</h2>
+
+        <p>
+            Study the topology below and answer the questions.
+        </p>
+
+        <!-- TOPOLOGY IMAGE -->
+        <img src="topology.jpg" alt="Network Topology">
+
+        <h3>Tasks</h3>
+
+        <ol>
+            <li>Create VLAN 10 and VLAN 20.</li>
+            <li>Configure Router-on-a-Stick.</li>
+            <li>Assign IP addresses.</li>
+            <li>Verify connectivity between PCs.</li>
+        </ol>
+
+        <button onclick="showAnswer()">
+            Show Hint
+        </button>
+
+    </div>
+
+    <script>
+        function showAnswer() {
+            alert("Check VLAN creation, trunk configuration and router subinterfaces.");
+        }
+    </script>
+
+</body>
+</html>
